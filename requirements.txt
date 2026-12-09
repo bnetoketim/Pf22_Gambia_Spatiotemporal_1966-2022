@@ -1,0 +1,8 @@
+# Python dependencies identified in selected analytical source imports.
+# Versions are not yet frozen or independently tested as a complete environment.
+matplotlib
+numpy
+openpyxl
+pandas
+scipy
+statsmodels

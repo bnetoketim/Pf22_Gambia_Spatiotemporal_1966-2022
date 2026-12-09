@@ -1,4 +1,4 @@
-# Pf22 Gambia: Spatiotemporal evolutionary dynamics (1966–2022)
+# Spatiotemporal variation in candidate antimalarial resistance genes in Gambian *Plasmodium falciparum*, 1966–2022
 
 Computational workflows for the study of 22 candidate antimalarial resistance genes in Gambian *Plasmodium falciparum* (1966–2022).
 
@@ -34,10 +34,16 @@ Expected TSV prefixes: `05_`, `20_`, `07_`, `21_`, `22_`, `13a_`, and `17_Sanger
 
 ## Execution and validation
 
-This private branch organises the selected source code by scientific purpose. The analytical source bytes are unchanged. Some scripts and their accompanying instructions still refer to their original execution directories and input paths; consult the [execution layout crosswalk](docs/execution-layout.md) before running them. End-to-end portability and final manuscript agreement have not yet been validated. See [validation criteria](docs/release-checklist.md).
+The repository organises the selected source code by scientific purpose. The analytical source bytes are unchanged. Some scripts and their accompanying instructions still refer to their original execution directories and input paths; consult the [execution layout crosswalk](docs/execution-layout.md) before running them. End-to-end portability and final manuscript agreement have not yet been validated. See [validation criteria](docs/release-checklist.md).
 
-Check selected source-file integrity from the repository root with `shasum -a 256 -c workflow_SHA256SUMS.txt` (or `sha256sum -c workflow_SHA256SUMS.txt` on Linux).
+Check selected source-file integrity from the repository root with `shasum -a 256 -c docs/workflow_SHA256SUMS.txt` (or `sha256sum -c docs/workflow_SHA256SUMS.txt` on Linux).
+
+## Software environment
+
+Install the source-derived Python dependency list with `python -m pip install -r requirements.txt`. This is not a frozen environment; see [software environment](docs/software-environment.md) for scope, external tools and validation limitations.
 
 ## Data access and citation
 
-Use authorised data sources and comply with access and redistribution terms. Raw genomic data and individual-level metadata are not distributed here. Software licensing, the final citation and versioned release remain subject to author approval.
+MalariaGEN Pf7 is publicly available. The merged study callset also includes non-public contributions; access to those data is governed by the source studies and their custodians. Requests may be directed to the manuscript corresponding author. Raw genomic data and individual-level metadata are not distributed here.
+
+See [citation metadata](CITATION.cff) for the associated manuscript citation (unpublished) and [licensing status](LICENSE). The repository has not yet received public-release approval or a final versioned release.

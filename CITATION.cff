@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when using these workflows. Citation metadata is provisional until author approval and publication."
+title: "Pf22 Gambia: computational workflows for spatiotemporal variation in candidate antimalarial resistance genes"
+type: software
+authors:
+  - name: "Pf22 Gambia study team"
+repository-code: "https://github.com/bnetoketim/Pf22_Gambia_Spatiotemporal_1966-2022"
+contact:
+  - given-names: "Blessed"
+    family-names: "Etoketim"
+preferred-citation:
+  type: unpublished
+  title: "Spatiotemporal variation in candidate antimalarial resistance genes in Gambian Plasmodium falciparum, 1966-2022"
+  authors:
+    - given-names: "Blessed"
+      family-names: "Etoketim"
+    - given-names: "Enock K."
+      family-names: "Amoako"
+    - given-names: "Brandon N."
+      family-names: "Amambua-Ngwa"
+    - given-names: "Mouhamadou Fadel"
+      family-names: "Diop"
+    - given-names: "Mustapha"
+      family-names: "Dibbasey"
+    - given-names: "Fatoumata"
+      family-names: "Bojang"
+    - given-names: "Majidah"
+      family-names: "Hamid-Adiamoh"
+    - given-names: "Mary"
+      family-names: "Oboh"
+    - given-names: "Haddijatou"
+      family-names: "Mbye"
+    - given-names: "Eniyou C."
+      family-names: "Oriero"
+    - given-names: "Umberto"
+      family-names: "D’Alessandro"
+    - given-names: "Lucas N."
+      family-names: "Amenga-Etego"
+    - given-names: "Alfred"
+      family-names: "Amambua-Ngwa"
