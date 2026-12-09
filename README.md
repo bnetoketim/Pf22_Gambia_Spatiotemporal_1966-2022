@@ -1,4 +1,4 @@
-# Spatiotemporal variation in candidate antimalarial resistance genes in Gambian *Plasmodium falciparum*, 1966–2022
+# Spatiotemporal variation in candidate antimalarial resistance genes in Gambian *Plasmodium falciparum*, 1966-2022
 
 Computational workflows for the study of 22 nuclear candidate antimalarial resistance genes in 1,969 Gambian *Plasmodium falciparum* isolates sampled between 1966 and 2022.
 
