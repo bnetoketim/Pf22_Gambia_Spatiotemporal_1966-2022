@@ -1,5 +1,5 @@
 # Statistical validation
 
-Model feasibility and robustness. Selected aggregate manuscript checks are provided separately in Supplementary_Code_1.py.
+Exploratory model feasibility and robustness, complemented by the manuscript aggregate verification script.
 
-See the [execution layout](../docs/execution-layout.md) for original path conventions and the [validation criteria](../docs/release-checklist.md) before running the workflows.
+See [input formats](../docs/input_data_dictionary.md), [execution layout](../docs/execution-layout.md) and [computational validation](../docs/computational-validation.md).

@@ -1,6 +1,6 @@
 # Execution layout
 
-The scientific folders in this repository are a source distribution layout, not an assertion that all original launchers work from these new paths. Original scripts retain their input and output path conventions. For validation, use an isolated execution workspace with authorised inputs and the original directory names expected by the scripts. Do not overwrite an existing analysis workspace. Preserve the relative locations of local modules and launchers.
+The repository groups source files by scientific purpose. The table maps source directories to the execution-directory names referenced by existing scripts. Use an isolated execution workspace, configure authorised input paths, and preserve the relative locations of local modules and launchers. Do not overwrite existing analytical outputs.
 
 | Repository source directory | Original execution directory |
 |---|---|
@@ -30,4 +30,4 @@ The scientific folders in this repository are a source distribution layout, not 
 | `09_figures_and_tables/resistance_marker_figures` | `reviews/Pf22_Stage18B_Marker_Review_v1` |
 | `07_resistance_marker_assessment/marker_genotype_audit` | `Pf22_Stage18_TreatmentEra_v1/hpc` |
 
-The treatment-era module and marker audit should be restored to the same original execution directory if running the original scripts. The two review packages under `reviews/` may require additional inputs or companion scripts; consult their code and validate dependencies. Figure generation that is coupled to a workflow stays within that workflow. Source checksums identify unchanged files, not successful execution or scientific validity.
+Place the treatment-era and marker-audit modules in their corresponding execution locations when using the original launchers. Figure routines can require analytical output tables or companion scripts. The source manifest verifies file identity, not execution or scientific validity.

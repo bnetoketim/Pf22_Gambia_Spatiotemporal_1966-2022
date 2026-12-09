@@ -1,23 +1,32 @@
 # Computational validation
 
-The computational workflows support the analysis of 22 candidate antimalarial resistance genes. The manuscript aggregate verification script is provided separately as [Supplementary Code 1](../Supplementary_Code_1.py).
+The repository provides analytical source code, deterministic synthetic tests and an aggregate statistical verification script.
 
-## Validation checks
+## Verified computational checks
 
-| Component | Verification | Status |
-| --- | --- | --- |
-| Workflow package | SHA-256 manifest and repository file-tree comparison | Passed |
-| Stage 16 | Synthetic genotype-relatedness analysis, cohort summaries and duplicate-pair detection | Passed |
-| Stage 17 | Synthetic direct-match chains, representative selection, FST and PCA comparison with independent SVD | Passed |
-| Stage 18 | K13 marker-count regression test using the target VCF and reference count tables | Requires authorised inputs |
-| Supplementary Code 1 | Selected aggregate manuscript analyses | Requires final supplementary tables |
+| Component | Verification |
+|---|---|
+| Source integrity | SHA-256 verification of the selected source archive and Git file-identity comparison after reorganisation. |
+| Source syntax | 49 Python files parsed successfully; 11 shell/Slurm scripts passed Bash syntax checks in the selected archive. |
+| Genotype handling | Synthetic sample linkage, pure/mixed/missing genotype classification and minimum-depth filtering passed. |
+| Genetic relatedness | Synthetic test passed for four cohorts, duplicate-pair detection, eight summary rows, expected figure exports and known opposing fixed alleles. |
+| Relatedness sensitivity | Synthetic direct-match chains, representative selection, matched-support FST, PCA against independent SVD and figure exports passed. |
+| Multiple-testing adjustment | Benjamini–Hochberg adjustment agreed with statsmodels on a synthetic test vector including tied and extreme p-values. |
 
-Synthetic tests establish implementation behaviour on fixtures, not independent verification of all manuscript findings.
+The tests were rerun on 9 December 2026 using Python 3.13.5, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0 and matplotlib 3.10.8. This test environment is distinct from the original study runtime.
 
-## Input requirements
+## Running the tests
 
-The workflow requires authorised genomic variant data, the study sample roster and linked metadata, target intervals, reference/annotation information, site and depth filters, and stage-specific configuration files. The Stage 18 marker test additionally requires the target VCF archive, marker input tables and the Stage 18 K13 era results. These inputs must not be assumed to be included in this code-only repository.
+From the repository root:
 
-## Reproducibility requirements
+```bash
+python example_data/check_example.py
+python 06_genetic_relatedness/relatedness_estimation/local/test_synthetic.py
+python 06_genetic_relatedness/relatedness_sensitivity/local/test_synthetic.py
+```
 
-Before release, reconcile the workflow with the final manuscript and supplementary tables, verify the WHO molecular-marker annotation workflow, provide portable path configuration and documented software versions, and resolve any missing non-restricted configuration files. Check data access and redistribution conditions before sharing inputs. No full end-to-end rerun or final scientific validation is claimed here.
+## Study-level verification
+
+[Supplementary Code 1](../Supplementary_Code_1.py) verifies selected aggregate manuscript analyses using the corresponding supplementary tables. The marker-genotype regression test requires the authorised candidate-gene VCF and reference count tables.
+
+The checks above establish source integrity and implementation behaviour on synthetic fixtures; they do not constitute an independent end-to-end reproduction of all study results. Study-level reruns require the authorised inputs described in [data availability](data_availability.md) and [input formats](input_data_dictionary.md).

@@ -1,5 +1,5 @@
 # Temporal analyses
 
-Historical robustness, treatment-era contrasts and variant-frequency synthesis.
+Historical and treatment-era variant prevalence, robustness analyses and variant-frequency contrasts.
 
-See the [execution layout](../docs/execution-layout.md) for original path conventions and the [validation criteria](../docs/release-checklist.md) before running the workflows.
+See [input formats](../docs/input_data_dictionary.md), [execution layout](../docs/execution-layout.md) and [computational validation](../docs/computational-validation.md).

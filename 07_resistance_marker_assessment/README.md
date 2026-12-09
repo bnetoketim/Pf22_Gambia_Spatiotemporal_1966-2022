@@ -1,5 +1,5 @@
 # Resistance-marker assessment
 
-Marker genotype audit. The October 2026 WHO compendium cross-reference implementation still requires independent source verification.
+Exact marker-genotype audit and codon representation. Non-detection of a variant record does not imply wild-type status.
 
-See the [execution layout](../docs/execution-layout.md) for original path conventions and the [validation criteria](../docs/release-checklist.md) before running the workflows.
+See [input formats](../docs/input_data_dictionary.md), [execution layout](../docs/execution-layout.md) and [computational validation](../docs/computational-validation.md).

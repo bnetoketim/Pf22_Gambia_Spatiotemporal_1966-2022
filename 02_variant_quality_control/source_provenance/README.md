@@ -1,16 +1,13 @@
-# Stage 10: Sequencing/calling provenance inventory
+# Source provenance
 
-This is a diagnostic audit, not another spatiotemporal model.
+Inventory of available sequencing and calling provenance, metadata fields and source-file descriptors.
 
-Run from your manuscript directory:
+## Inputs and execution
 
-```bash
-cd "$HOME/Documents/non_conventional_manuscript/plasmodium/"
-python3 Pf22_Stage10_Provenance_Audit_v1/audit_provenance.py --root "$PWD"
-```
+Use the authorised study workspace and source headers; unknown source characteristics must remain unresolved.
 
-Requires `openpyxl` for `metadata.xlsx` (`python3 -m pip install --user openpyxl` if absent). Reads `Pf22_results_v2/Pf22_TARGETS_1969.vcf.gz` and `metadata.xlsx`. Outputs under `Pf22_Stage10_Provenance_Audit_v1/results/`.
+## Source files
 
-The output inventories VCF header provenance, FORMAT definitions, metadata columns and any potential batch/platform fields. It does **not** prove why missingness changes after 2015, and it does not select a final SNP threshold. Review any sensitive metadata values before sharing.
+- [`audit_provenance.py`](audit_provenance.py)
 
-Also request the upstream variant calling workflow, per-sample sequencing coverage, original BAM/CRAM QC if available, and source-cohort/batch mapping. Do not infer these from the VCF alone.
+See the [execution layout](../../docs/execution-layout.md) and [input data dictionary](../../docs/input_data_dictionary.md) for the required workspace and data-access conditions.
