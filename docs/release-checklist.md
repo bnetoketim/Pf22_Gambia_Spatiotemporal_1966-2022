@@ -1,15 +1,13 @@
-# Manuscript code release checklist
+# Analytical workflow validation
 
-- [ ] Recover original executed scripts and the prepared Supplementary Code 1 archive.
-- [ ] Identify final scripts versus superseded or exploratory versions.
-- [ ] Verify input sources, sample selection, reference and annotation versions, and callability rules.
-- [ ] Map each final table and figure to the generating scripts and parameters.
-- [ ] Verify historical temporal analyses, contemporary spatial analyses and population structure workflows.
-- [ ] Verify WHO marker cross-reference workflow and provenance.
-- [ ] Record actual tool and package versions and portable execution instructions.
-- [ ] Review all files for credentials, personal paths, sample identifiers, restricted data and third-party redistribution conditions.
-- [ ] Test the released code against authorised inputs and compare outputs to manuscript results.
-- [ ] Confirm authorship, licensing and public-release approval.
-- [ ] Establish a fixed release identifier and manuscript code availability statement.
+- [ ] Map scripts to manuscript methods, tables and figures.
+- [ ] Select the analytical version supported by validated outputs and execution records; compare code changes and dependencies before excluding superseded versions.
+- [ ] Verify sample selection, reference and annotation versions, genotype filters and callability criteria.
+- [ ] Verify historical temporal, contemporary spatial, population structure and resistance-marker analyses.
+- [ ] Record software versions, configuration requirements and execution order.
+- [ ] Test the selected workflow with authorised inputs and compare results with manuscript outputs.
+- [ ] Confirm data-access conditions, redistribution rights and software licensing.
+- [ ] Check that the release contains no credentials, private paths, restricted metadata or unapproved data.
+- [ ] Establish a versioned release and code availability statement.
 
-The repository is not yet a validated Supplementary Code 1 release. The ignore rules reduce accidental uploads but are not a security boundary; inspect staged changes before every commit.
+The analysis scripts are intended to support reproducibility of the manuscript. Validation and public-release approval must be completed before release. File modification times and successful job records alone do not establish the exact executed source version.
