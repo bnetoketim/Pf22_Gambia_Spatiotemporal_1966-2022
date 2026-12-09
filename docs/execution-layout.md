@@ -4,8 +4,6 @@ The scientific folders in this repository are a source distribution layout, not 
 
 | Repository source directory | Original execution directory |
 |---|---|
-| `01_data_preparation/targeted_variant_recovery` | `PX1_NFS1_Local_Recovery_v3` |
-| `01_data_preparation/partial_vcf_inspection` | `PX1_NFS1_probe` |
 | `01_data_preparation/candidate_gene_extraction` | `Pf23_HPC_Extraction` |
 | `01_data_preparation/genomewide_variant_extraction` | `Pf22_Stage14_GenomewideRecovery_v1` |
 | `02_variant_quality_control/genotype_and_metadata_qc` | `Pf22_Stage1_QC_Metadata_v1` |

@@ -6,7 +6,7 @@ Computational workflows for the study of 22 candidate antimalarial resistance ge
 
 | Component | Scope |
 |---|---|
-| [Data preparation](01_data_preparation/) | Candidate-gene extraction, supplementary targeted variant recovery, partial VCF inspection and genome-wide variant extraction. |
+| [Data preparation](01_data_preparation/) | Single-callset extraction of all 22 nuclear candidate genes, and separate genome-wide variant extraction for population structure. |
 | [Variant quality control](02_variant_quality_control/) | Genotype/metadata QC, callability, depth sensitivity, all-gene summaries, comparability and source ascertainment. |
 | [Temporal analyses](03_temporal_analyses/) | Historical robustness, treatment-era contrasts and variant-frequency synthesis. |
 | [Spatial analyses](04_spatial_analyses/) | Matched geographical and temporal comparisons. |
@@ -15,6 +15,10 @@ Computational workflows for the study of 22 candidate antimalarial resistance ge
 | [Resistance-marker assessment](07_resistance_marker_assessment/) | Marker genotype audit. The October 2026 WHO compendium cross-reference implementation still requires independent source verification. |
 | [Statistical validation](08_statistical_validation/) | Model feasibility and robustness. Selected aggregate manuscript checks are provided separately in Supplementary_Code_1.py. |
 | [Figures and tables](09_figures_and_tables/) | Dedicated visualization and review scripts; tightly coupled figure-generation routines remain with their analytical modules. |
+
+## Study callset
+
+All 22 nuclear targets are analysed from one indexed VCF, `Pf22_TARGETS_1969.vcf.gz`, containing 1,969 study isolates and 8,011 interval-overlapping records. Downstream annotation QC identifies 6,320 gene-ID-supported records. The single-pass extraction originally queried 23 intervals; no mitochondrial variant records were recovered, and CYTB was excluded from the final nuclear-gene manifest. The finalisation script copies the indexed nuclear callset without modifying genotypes and checks sample identity and record counts. Separate gene-specific extraction is not required. Genome-wide extraction is a complementary workflow for population structure.
 
 ## Supplementary Code 1
 
