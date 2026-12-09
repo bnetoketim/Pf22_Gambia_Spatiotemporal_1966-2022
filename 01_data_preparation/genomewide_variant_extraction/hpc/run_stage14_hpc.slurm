@@ -10,7 +10,7 @@ PROJECT='/mnt/nas2/BEtoketim/plasmodium'
 PACKAGE="$PROJECT/Pf22_Stage14_GenomewideRecovery_v1"
 SOURCE="$PROJECT/pass_core_PF_GM_ALL_PAMGEN_OTHERS_WGS_updated.vcf"
 cd "$PACKAGE"
-# Load your site's htslib module if 'bgzip'/'tabix' are not already in PATH.
+# Load the local htslib module if 'bgzip'/'tabix' are not already in PATH.
 module load htslib/1.19.1
 command -v python3 >/dev/null || { echo 'ERROR: Python3 missing'; exit 1; }
 command -v bgzip >/dev/null || { echo 'ERROR: bgzip missing; load appropriate htslib module'; exit 1; }

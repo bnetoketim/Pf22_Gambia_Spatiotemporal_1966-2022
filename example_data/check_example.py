@@ -28,7 +28,8 @@ assert [row['sample_id'] for row in metadata] == lines[0][9:]
 assert len({row['sample_id'] for row in metadata}) == 4
 expected_gt = [[1, 2, 3, 0], [2, 1, 2, 3]]
 expected_dp5 = [['ref', 'alt', 'mixed', 'missing'], ['missing', 'ref', 'alt', 'missing']]
-for row, gt, dp5 in zip(lines[1:], expected_gt, expected_dp5, strict=True):
+assert len(lines) - 1 == len(expected_gt) == len(expected_dp5)
+for row, gt, dp5 in zip(lines[1:], expected_gt, expected_dp5):
     assert [qc.classified_gt(cell) for cell in row[9:]] == gt
     assert [marker.state(cell, row[8].split(':'), 5) for cell in row[9:]] == dp5
 p = np.array([0.01, 0.2, 0.01, 0.03, 0.9, 1.0])

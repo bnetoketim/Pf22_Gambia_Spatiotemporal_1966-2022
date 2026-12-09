@@ -359,7 +359,7 @@ def inspect_other_sources(vcfs,study_ids,out):
 
 def main():
     ap=argparse.ArgumentParser(description='Pf22 Stage13: genome-wide source inventory and targeted panel diagnostic PCA')
-    ap.add_argument('--root',type=Path,default=DEFAULT_ROOT,help='Base project directory on your Mac')
+    ap.add_argument('--root',type=Path,default=DEFAULT_ROOT,help='Base project directory')
     ap.add_argument('--vcf',type=Path,default=None)
     ap.add_argument('--metadata',type=Path,default=None)
     ap.add_argument('--pf7-metadata',type=Path,default=None,help='Optional public Pf7_samples.txt')
@@ -372,7 +372,7 @@ def main():
     pf7=args.pf7_metadata or STAGE/'public_metadata/Pf7_samples.txt'
     pf8=args.pf8_metadata or STAGE/'public_metadata/Pf8_samples.txt'
     out=args.output.expanduser();out.mkdir(parents=True,exist_ok=True)
-    if not vcf.exists():raise SystemExit(f'Missing target VCF: {vcf}. Re-extract Pf22_results_v2.zip into your working directory.')
+    if not vcf.exists():raise SystemExit(f'Missing target VCF: {vcf}. Provide the authorised candidate-gene VCF in the configured execution workspace.')
     if not meta.exists():raise SystemExit(f'Missing Stage1 metadata: {meta}. Re-extract Pf22_Stage1_QC_results.zip.')
     report=[]
     add_report(report,'STAGE 13 — SOURCE MAPPING AND TARGETED-PANEL STRUCTURE READINESS')

@@ -6,8 +6,8 @@ The repository provides analytical source code, deterministic synthetic tests an
 
 | Component | Verification |
 |---|---|
-| Source integrity | SHA-256 verification of the selected source archive and Git file-identity comparison after reorganisation. |
-| Source syntax | 49 Python files parsed successfully; 11 shell/Slurm scripts passed Bash syntax checks in the selected archive. |
+| Source integrity | SHA-256 source-manifest verification and Git file-identity comparison after reorganisation; the manifest records the current analytical source files. |
+| Source syntax | 50 Python files parsed successfully using the Python 3.9 grammar; 11 shell/Slurm scripts passed Bash syntax checks. |
 | Genotype handling | Synthetic sample linkage, pure/mixed/missing genotype classification and minimum-depth filtering passed. |
 | Genetic relatedness | Synthetic test passed for four cohorts, duplicate-pair detection, eight summary rows, expected figure exports and known opposing fixed alleles. |
 | Relatedness sensitivity | Synthetic direct-match chains, representative selection, matched-support FST, PCA against independent SVD and figure exports passed. |

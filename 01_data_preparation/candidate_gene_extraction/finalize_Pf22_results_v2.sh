@@ -88,7 +88,7 @@ VCF type: BGZF (valid gzip) with fresh .tbi index
 VCF sha256: $sha
 Study-specific site QC: NOT YET FINALISED
 Study-specific time / region metadata join: NOT YET VERIFIED HERE
-PX1 E1023G chr7:895277 A>G: ABSENT from this parent VCF, not assumed reference; exclude from this source-based modelling pending Martha comparison
+PX1 E1023G chr7:895277 A>G: ABSENT from this parent VCF, not assumed reference; exclude from this source-based modelling pending independent source comparison
 Original genotype GT, AD/DP/GQ when present: unchanged
 Cohort AC/AN/AF: Do not use parent cohort estimates; recalculate from these 1,969 sample columns using a documented treatment for 0/1 calls
 Target-gene specificity: intervals include noncoding/intergenic overlaps; apply gene-ID consequence filters at analysis stage as appropriate

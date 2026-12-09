@@ -7,7 +7,7 @@
 
 set -euo pipefail
 
-# These paths use the user's stated NAS directory. Change them if your layout differs.
+# Configure the project and parent VCF paths for the execution environment.
 PROJECT_DIR='/mnt/nas2/BEtoketim/plasmodium/Pf23_HPC_Extraction'
 PARENT_VCF='/mnt/nas2/BEtoketim/plasmodium/pass_core_PF_GM_ALL_PAMGEN_OTHERS_WGS_updated.vcf'
 RESULTS_DIR="$PROJECT_DIR/results"

@@ -149,7 +149,7 @@ class Atlas:
     def hist_overlap(self):
         cross=pd.read_csv(self.src/'08_Pf7_Pf8_public_metadata_sample_crosswalk.tsv',sep='\t',dtype={'year_exact':int})
         cross['matched']=np.select([(cross.Pf8_matched=='YES'),(cross.Pf7_matched=='YES')],['Pf8-listed','Pf7-listed only'],default='Neither')
-        # Pf7 is a strict subset of Pf8 matches for the current uploaded results.
+        # Pf7 is a strict subset of Pf8 matches for the evaluated dataset.
         total=cross.groupby('year_exact').size().rename('n_total')
         both=((cross.Pf7_matched=='YES')&(cross.Pf8_matched=='YES')).sum()
         label_counts=pd.DataFrame({'variable':['n_study','n_pf7_matched','n_pf8_matched','n_both','n_neither'],
