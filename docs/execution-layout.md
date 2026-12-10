@@ -30,4 +30,4 @@ The repository groups source files by scientific purpose. The table maps source 
 | `09_figures_and_tables/resistance_marker_figures` | `reviews/Pf22_Stage18B_Marker_Review_v1` |
 | `07_resistance_marker_assessment/marker_genotype_audit` | `Pf22_Stage18_TreatmentEra_v1/hpc` |
 
-Place the treatment-era and marker-audit modules in their corresponding execution locations when using the original launchers. Figure routines can require analytical output tables or companion scripts. The source manifest verifies file identity, not execution or scientific validity.
+The treatment-era and resistance-marker workflows use the directory structure specified above. Figure-generation scripts use the corresponding analytical output tables and, where applicable, associated helper modules. The SHA-256 manifest provides a record of analytical source-file integrity. Computational test coverage and study-level reproduction requirements are described in [Computational validation](computational-validation.md).
