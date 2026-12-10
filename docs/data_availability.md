@@ -1,6 +1,6 @@
 # Data availability
 
-The computational workflows accompany the study of 22 candidate antimalarial resistance genes in Gambian *Plasmodium falciparum* (1966–2022).
+The computational workflows accompany the study of 22 candidate antimalarial resistance genes in Gambian *Plasmodium falciparum* (1966-2022).
 
 ## Genomic data and metadata
 
